@@ -1,26 +1,38 @@
 {
-    "aztec3-circuits-wasm-linux-clang": {
-      "buildDir": "cpp",
-      "dockerfile": "dockerfiles/Dockerfile.wasm-linux-clang",
-      "rebuildPatterns": ["^cpp/"],
-      "dependencies": []
-    },
-    "aztec3-circuits-wasm-linux-clang-assert": {
-      "buildDir": "cpp",
-      "dockerfile": "dockerfiles/Dockerfile.wasm-linux-clang-assert",
-      "rebuildPatterns": ["^cpp/"],
-      "dependencies": []
-    },
-    "aztec3-circuits-x86_64-linux-clang": {
-      "buildDir": "cpp",
-      "dockerfile": "dockerfiles/Dockerfile.x86_64-linux-clang",
-      "rebuildPatterns": ["^cpp/"],
-      "dependencies": []
-    },
-    "aztec3-circuits-x86_64-linux-clang-assert": {
-      "buildDir": "cpp",
-      "dockerfile": "dockerfiles/Dockerfile.x86_64-linux-clang-assert",
-      "rebuildPatterns": ["^cpp/"],
-      "dependencies": []
-    }
+  "aztec3-circuits-wasm-linux-clang": {
+    "buildDir": "cpp",
+    "dockerfile": "dockerfiles/Dockerfile.wasm-linux-clang",
+    "rebuildPatterns": [
+      "^cpp/",
+      "^dockerfiles/Dockerfile.wasm-linux-clang"
+    ],
+    "dependencies": []
+  },
+  "aztec3-circuits-wasm-linux-clang-assert": {
+    "buildDir": "cpp",
+    "dockerfile": "dockerfiles/Dockerfile.wasm-linux-clang-assert",
+    "rebuildPatterns": [
+      "^cpp/",
+      "^dockerfiles/Dockerfile.wasm-linux-clang-assert"
+    ],
+    "dependencies": []
+  },
+  "aztec3-circuits-x86_64-linux-clang": {
+    "buildDir": "cpp",
+    "dockerfile": "dockerfiles/Dockerfile.x86_64-linux-clang",
+    "rebuildPatterns": [
+      "^cpp/",
+      "^dockerfiles/Dockerfile.x86_64-linux-clang"
+    ],
+    "dependencies": []
+  },
+  "aztec3-circuits-x86_64-linux-clang-assert": {
+    "buildDir": "cpp",
+    "dockerfile": "dockerfiles/Dockerfile.x86_64-linux-clang-assert",
+    "rebuildPatterns": [
+      "^cpp/",
+      "^dockerfiles/Dockerfile.x86_64-linux-clang-assert"
+    ],
+    "dependencies": []
   }
+}
